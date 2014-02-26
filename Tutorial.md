@@ -1,6 +1,6 @@
 For the tutorial we use 2 small human chromosomes (hg19): chr21 and chr22. These chromosomes where downloaded from:  
 * http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/chr21.fa.gz  
-* http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/chr22.fa.gz  
+* http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/chr22.fa.gz    
 The used chromosomes were placed in the example folder, under A_chromosomes.  
   
 The restriction enzyme used is ApekI. The cutsite is G^CWGC. More information about this enzyme can be found on https://www.neb.com/products/r0643-apeki.  
@@ -15,7 +15,7 @@ where -d is the digest site, -l is the sequencing length, -f is the file with li
   
 This will generate 2 files (the output can be found under the 1_digest folder):  
 *    genome.Enzyme.100nt.digest.bed  
-*    genome.Enzyme.100nt.digest_results  
+*    genome.Enzyme.100nt.digest_results    
 The bed file contains all start-stop locations of the sequenced portion (based on a read length of 100bp) of all fragments that are above or equal to 100bp and below or equal to 1000bp in length. The results file give a brief summary of the fragments, including the total number of fragments and the number of fragments between 100-1000bp.  For fragments between 100-1000bp, the results file also indicates the number of fragments per chromosome, the distribution of distances between fragments, and the distribution of fragment lengths.  
   
 When using this digest-tool for research, it is possible to determine the SNPs that will be sequenced. 
