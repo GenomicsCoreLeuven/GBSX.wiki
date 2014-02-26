@@ -1,4 +1,3 @@
-## Demultiplexer
 
 This program demultiplexes fastq or fastq.gz files obtained from sequencing with 
 inline barcodes.  
