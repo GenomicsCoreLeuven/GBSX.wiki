@@ -1,4 +1,3 @@
-## Restriction Enzyme Predictor
  
 mandatory parameters:  
 *    `-d`    digest sequence  
