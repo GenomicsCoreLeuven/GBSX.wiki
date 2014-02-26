@@ -1,4 +1,3 @@
-## Barcode Generator
 
 mandatory parameters:  
 *    `-b`    the number of barcodes needed   
