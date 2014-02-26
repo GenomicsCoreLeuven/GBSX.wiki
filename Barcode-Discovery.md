@@ -1,4 +1,3 @@
-## Barcode Discovery
 
 This program searches for possible barcodes and barcode enzyme combinations.   
 Designed for the discovery of sequencing errors, or unused barcodes when a large
