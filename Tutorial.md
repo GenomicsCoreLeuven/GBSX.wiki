@@ -5,7 +5,7 @@ The used chromosomes were placed in the example folder, under A_chromosomes.
   
 The restriction enzyme used is ApekI. The cutsite is G^CWGC. More information about this enzyme can be found on https://www.neb.com/products/r0643-apeki.  
 
-## GBSX Digest
+### GBSX Digest
 For the usage of this perl module, you must have BioPerl installed (installation instructions on http://www.bioperl.org/wiki/Installing_BioPerl).  
   
 For running the script we have to configure a txt-file with on each line the full path to a fasta file to use in the digest (let's call this file chromosomeLinks.txt, an example is found in example/1_digest).
@@ -29,7 +29,7 @@ Bedtools can be used to get the snp positions:
     `/home/GenomicsCore/bedtools/intersectBed -a 1_digest/genome.Enzyme.100nt.digest.bed -b A_chromosomes/snp138.chr21-22.bed > snps.bed`  
 In total 90271 snps are found in the GBS fragments.  
   
-## GBSX Generate barcodes
+### GBSX Generate barcodes
 For the creation of unique barcodes, the BarcodeGenerator is used.   
 For this tutorial 5 barcodes will be created, using the ApeKI enzyme:  
     `java -jar ../../releases/latest/GBSX_v1.0.jar --BarcodeGenerator -b 5 -e ApeKI`
@@ -40,7 +40,7 @@ The result of this tool are 2 files:
 The outcome of this tool will always be different. This is because the generated barcodes
 are completely random. The best practice is to manually check the position matrix to see if every bases occurs equally on every position.   
   
-## GBSX Demultiplex
+### GBSX Demultiplex
 Because of the random barcodes, use for this part of the tutorial the barcodes in the 2_barcodes folder.
 For the demultiplexing we adjust the original barcode_list.txt file. Sample names are added in the first column, the second column will be 
 the generated barcodes, the last column will be the restriction enzyme, here ApeKI.  
@@ -52,7 +52,7 @@ For the demultiplexing, the standard parameters should be fine (starting in the 
     `java -jar ../releases/latest/GBSX_v1.0.jar --Demultiplexer -f1 B_simulated_data/simulation.R1.fastq.gz -f2 B_simulated_data/simulation.R2.fastq.gz -i 3_demultiplex/barcode_list.txt -gzip true -o 3_demultiplex/`
   
   
-## GBSX Barcode predictor
+### GBSX Barcode predictor
 For the illustration of the barcode predictor, the output of the simulator is analyzed. With the standard parameters this results in the same stats as for 
 the demultiplexing (for no mismatches).  
     `java -jar ../releases/latest/GBSX_v1.0.jar --BarcodeDiscovery -f1 B_simulated_data/simulation.R1.fastq.gz -gzip true -max 16 -o 4_predictor` 
