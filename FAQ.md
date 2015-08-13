@@ -7,4 +7,4 @@ awk 'BEGIN{filename="file1"}{if($1 ~ />/){filename=$1; sub(/>/,"",filename); pri
 ls -1 \`pwd\`/* > ../scaffold_list.txt;
 cd ..;
 
-But you have to notice that you will miss the fragments/locations that are overlapping contig breaks.
+But you have to notice that you will miss those fragments/locations that start and ends in different contigs.
